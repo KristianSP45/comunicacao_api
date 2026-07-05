@@ -1,5 +1,10 @@
+com\luizalebs\comunicacao_api\business\converter\ComunicacaoConverterMapperImpl.class
 com\luizalebs\comunicacao_api\infraestructure\client\EmailClient.class
+com\luizalebs\comunicacao_api\infraestructure\exceptions\ConflictException.class
 com\luizalebs\comunicacao_api\business\service\EmailService.class
+com\luizalebs\comunicacao_api\business\converter\ComunicacaoConverterMapper.class
+com\luizalebs\comunicacao_api\infraestructure\exceptions\GlobalExceptionHandler.class
+com\luizalebs\comunicacao_api\infraestructure\exceptions\IllegalArgumentException.class
 com\luizalebs\comunicacao_api\business\converter\ComunicacaoConverter.class
 com\luizalebs\comunicacao_api\infraestructure\repositories\ComunicacaoRepository.class
 com\luizalebs\comunicacao_api\api\dto\ComunicacaoOutDTO$ComunicacaoOutDTOBuilder.class
