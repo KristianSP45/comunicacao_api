@@ -38,10 +38,10 @@ public class ComunicacaoService {
     }
 
     public ComunicacaoOutDTO buscarStatusComunicacao(String emailDestinatario) {
-        ComunicacaoEntity entity = repository.findByEmailDestinatario(emailDestinatario);
         if(emailDestinatario == null){
             throw new IllegalArgumentException("Dados da comunicação não podem ser nulos");
         }
+        ComunicacaoEntity entity = repository.findByEmailDestinatario(emailDestinatario);
 
         if (Objects.isNull(entity)) {
             throw new ResourceNotFoundException("Agendamento não cadastrado");
@@ -92,6 +92,7 @@ public class ComunicacaoService {
         }
 
         entity.setStatusEnvio(statusEnvioEnum);
-        return mapper.paraDTO(repository.save(entity));
+        repository.save(entity);
+        return mapper.paraDTO(entity);
     }
 }
