@@ -27,7 +27,6 @@ import java.util.Optional;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.*;
-import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertThrows;
 import static org.mockito.Mockito.*;
 
@@ -157,7 +156,7 @@ public class ComunicacaoServiceTest {
     }
 
     @Test
-    void devebuscaComunicacaoPorPeriodoComSucesso(){
+    void deveBuscaComunicacaoPorPeriodoComSucesso(){
         when(comunicacaoRepository.findByDataHoraEnvioBetweenAndStatusEnvio(dataInicial, dataFinal, StatusEnvioEnum.PENDENTE)).thenReturn(comunicacaoEntity);
         when(comunicacaoConverterMapper.paraDTO(comunicacaoEntity)).thenReturn(comunicacaoOutDTO);
 
